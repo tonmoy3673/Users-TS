@@ -1,0 +1,49 @@
+
+.user-title{
+    text-align: center;
+    font-size: 25px;
+    color: darkgoldenrod;
+    padding-top: 20px;
+
+}
+
+#users-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+  gap: 20px;
+
+}
+
+#loading {
+  text-align: center;
+  padding: 10px 0;
+  font-size: 24px;
+  color: chocolate;
+  font-weight: 600;
+  display: none;
+}
+#details-btn{
+    padding: 7px 10px;
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    outline: none;
+    border: 0;
+    cursor: pointer;
+    transition: all;
+    transition-duration: 0.3s;
+    background-color:darkgoldenrod;
+    color: white;
+
+}
+#details-btn:hover{
+    background-color: chocolate;
+    color: white;
+}
+.user-details{
+    text-align:center ;
+    font-size: 22px;
+    color:darkgoldenrod;
+}
